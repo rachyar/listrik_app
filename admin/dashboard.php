@@ -124,7 +124,9 @@ $total_halaman = ceil($total_data / $batas);
      * Inline style digunakan agar modul ini independen dan mudah dihapus saat production.
      */
     ?>
-    <div style="position: fixed; bottom: 10px; right: 10px; background: rgba(0,0,0,0.8); color: #0f0; padding: 15px; border-radius: 5px; font-family: monospace; font-size: 12px; z-index: 9999;">
+    <div style="position: fixed; bottom: 10px; right: 10px; background: rgba(0,0,0,0.8); 
+    color: #0f0; padding: 15px; border-radius: 5px; font-family: monospace; 
+    font-size: 12px; z-index: 9999;">
         <strong>[ SYSTEM PROFILER ]</strong><br>
         <hr style="border-color: #333;">
         Time Load : <?php echo number_format($execution_time, 5); ?> seconds<br>
