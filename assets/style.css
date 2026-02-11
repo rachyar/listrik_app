@@ -1,38 +1,71 @@
-/* --- KODE LAMA (Tetap Pertahankan) --- */
 body { 
     font-family: 'Segoe UI', sans-serif; 
     background-color: #f4f6f9; 
     margin: 0; 
 }
-/* ... (kode container, header, btn, table, input tetap sama) ... */
+
+.container { 
+    max-width: 1000px; /* PERBAIKAN: Gunakan tanda hubung (-) */
+    margin: 30px auto; 
+    background: white; 
+    padding: 20px; 
+    border-radius: 8px; 
+    box-shadow: 0 0 10px rgba(0,0,0,0.1); 
+}
+
+.header { 
+    background: #2c3e50; 
+    color: white; 
+    padding: 15px; 
+    border-radius: 8px 8px 0 0; 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+}
+
+.btn { 
+    padding: 8px 15px; 
+    border: none; 
+    border-radius: 4px; 
+    cursor: pointer; 
+    text-decoration: none; 
+    color: white; 
+    font-size: 14px;
+}
+
+.btn-primary { background: #3498db; }
+.btn-danger { background: #e74c3c; }
+.btn-success { background: #2ecc71; }
+
+table { 
+    width: 100%; 
+    border-collapse: collapse; 
+    margin-top: 20px; 
+}
+
+th, td { 
+    padding: 12px; 
+    border-bottom: 1px solid #ddd; 
+    text-align: left; 
+}
+
+th { background-color: #f8f9fa; }
+
+.form-group { margin-bottom: 15px; }
+
+input, select { 
+    width: 100%; 
+    padding: 10px; 
+    border: 1px solid #ddd; 
+    border-radius: 4px; 
+    box-sizing: border-box;
+}
+
 .login-box { 
-    max-width: 400px; 
+    max-width: 400px; /* PERBAIKAN: Gunakan tanda hubung (-) */
     margin: 100px auto; 
     padding: 30px; 
     background: white; 
     border-radius: 8px; 
     box-shadow: 0 5px 15px rgba(0,0,0,0.2); 
 }
-
-/* --- TAMBAHAN UNTUK TUGAS 8 (BEST PRACTICES) --- */
-
-/* 1. Class untuk Pagination (Memindahkan dari inline style PHP) */
-.pagination { margin-top: 10px; }
-.page-link { 
-    display: inline-block; padding: 5px 10px; 
-    border: 1px solid #ddd; margin-right: 5px; 
-    text-decoration: none; color: #333; border-radius: 3px;
-}
-.page-link.active { background-color: #3498db; color: white; border-color: #3498db; }
-.page-link:hover { background-color: #eee; }
-
-/* 2. Class untuk Badge Status (Menggantikan logic warna di PHP) */
-.badge {
-    padding: 3px 8px;
-    border-radius: 3px;
-    color: white;
-    font-size: 12px;
-    font-weight: bold;
-}
-.badge-success { background-color: #2ecc71; } /* Hijau untuk Lunas */
-.badge-warning { background-color: #f39c12; } /* Orange untuk Belum Bayar */
