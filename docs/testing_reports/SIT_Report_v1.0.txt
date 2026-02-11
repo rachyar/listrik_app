@@ -1,0 +1,48 @@
+===========================================================
+BERITA ACARA PENGUJIAN INTEGRASI SISTEM (SIT)
+===========================================================
+Nama Aplikasi : E-PowerPay (Listrik Pascabayar)
+Versi         : 1.0
+Tanggal       : [Isi Tanggal Hari Ini]
+Penguji       : [Nama Anda]
+===========================================================
+
+A. SKENARIO PENGUJIAN
+   Fokus: Integrasi Modul Admin (Input) -> Database (Trigger) -> Modul Pelanggan (Output)
+
+B. HASIL PENGUJIAN (TEST LOG)
+
+   1. Skenario: Input Penggunaan & Trigger Tagihan
+      -------------------------------------------------------
+      [ID: INT-01] Login Admin
+      - Status: PASSED (Berhasil masuk dashboard)
+      
+      [ID: INT-02] Input Meteran (Awal: 1000, Akhir: 1200)
+      - Status: PASSED (Data tersimpan, alert muncul)
+      
+      [ID: INT-03] Cek Database Trigger (Tabel Tagihan)
+      - Harapan : Data tagihan muncul otomatis dengan jumlah 200 kWh.
+      - Aktual  : Data ditemukan di tabel 'tagihan'.
+      - Status  : PASSED (Integrasi Database Sukses)
+
+   2. Skenario: Tampilan Dashboard Pelanggan
+      -------------------------------------------------------
+      [ID: INT-04] Login Pelanggan
+      - Status: PASSED
+      
+      [ID: INT-05] Cek Tagihan di Dashboard
+      - Harapan : Muncul tagihan bulan ini, status 'Belum Bayar'.
+      - Aktual  : Data tampil sesuai input admin.
+      - Status  : PASSED (Integrasi Backend-Frontend Sukses)
+
+C. KESIMPULAN
+   Seluruh modul telah terintegrasi dengan baik. Alur data dari Admin ke Pelanggan 
+   berjalan lancar tanpa error (0 Defects). 
+   Sistem dinyatakan SIAP untuk digunakan.
+
+===========================================================
+Disahkan Oleh,
+
+( Tanda Tangan )
+Lead Developer / Asesor
+===========================================================
